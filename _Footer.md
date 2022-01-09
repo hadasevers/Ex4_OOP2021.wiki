@@ -35,6 +35,7 @@ Each agent's speed of progress is perfected according to his speed, rib speed, a
 ## **How to implement the functions and algorithms:**
 
 **The first function** - Start location: start_pos (num_of_agent)
+
 The function gets the number of agents there are at the current game stage.
 The function uses an help function - a function that returns a list of all the Pokemon that are in the graph arranged according to their value.
 When the larger the Pokemon value, the Pokemon is located at the beginning of the list.
@@ -45,6 +46,7 @@ Finally - there is a loop that places each agent on the next Pokemon on the list
 That is, if the highest value Pokemon is on a edge that starts at node 2, then the first agent will be placed in a starting position at node 2.
 
 **The second function** - defines the next target of an agent.
+
 This function uses the Dijkstra's_algorithm.
 Here too we will use the list of Pokemon that are in the graph.
 At first, the function removes from the list all the Pokemon that have an agent on their way to them and very close to them.
@@ -56,6 +58,7 @@ When she finds the same Pokemon, before she moves on to the next agent - it upda
 And deletes from the list of Pokemon the Pokemon that are on the same side or very close to the same Pokemon as we mentioned in the previous function.
 
 **The third function** - determines when to call the action "move".
+
 As we explained at the beginning this function is only necessary because of the limitation in the use of this operation.
 We defined in the function two cases-
 One case - if there is an agent who is really close to a Pokemon - whether he is on the node of the Pokemon's source or on the edge right near him -
@@ -69,6 +72,15 @@ We will then wait for the time it will take for that agent to reach its target n
 So on the one hand - we optimized the calls for action "move" according to our needs, precisely so as not to miss any Pokemon, and on the other hand - we did not call it beyond what is allowed.
 
 ## **The Game Screen:**
+
+You can see in the pictures the two types of Pokemon-
+Pokemon of the "up" type, and Pokemon of the "down" type.
+
+When the first type of Pokemon is marked as an orange triangle pointing upwards.
+That is, the Pokemon is on the edge whose source node number is lower than the target node number.
+And the Pokemon of the second type - "down", marked as a triangle in a light blue color pointing downwards.
+That is, the number of the source node of the edge on which the Pokemon is placed, is bigger than the number of the target node.
+
 
 ![Pictures from the game](https://github.com/hadasevers/Ex4_OOP2021/blob/main/wiki_image/%D7%A9%D7%A7%D7%95%D7%A4%D7%99%D7%AA1.JPG)
 ![](https://github.com/hadasevers/Ex4_OOP2021/blob/main/wiki_image/%D7%A9%D7%A7%D7%95%D7%A4%D7%99%D7%AA4.JPG)
