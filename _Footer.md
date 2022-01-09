@@ -69,3 +69,4 @@ We will then wait for the time it will take for that agent to reach its target n
 So on the one hand - we optimized the calls for action "move" according to our needs, precisely so as not to miss any Pokemon, and on the other hand - we did not call it beyond what is allowed.
 
 ![Pictures from the game](https://github.com/hadasevers/Ex4_OOP2021/blob/main/wiki_image/%D7%A9%D7%A7%D7%95%D7%A4%D7%99%D7%AA1.JPG)
+![](https://github.com/hadasevers/Ex4_OOP2021/blob/main/wiki_image/%D7%A9%D7%A7%D7%95%D7%A4%D7%99%D7%AA4.JPG)
