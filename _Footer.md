@@ -1,4 +1,4 @@
-# _**The Pokemons Game:**_
+[Pictures from the game](file:///C:/Users/User/Documents/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D/%D7%9E%D7%93%D7%A2%D7%99%20%D7%94%D7%9E%D7%97%D7%A9%D7%91/%D7%A9%D7%A0%D7%94%20%D7%91/%D7%A1%D7%9E%D7%A1%D7%98%D7%A8%20%D7%90/%D7%9E%D7%95%D7%A0%D7%97%D7%94%20%D7%A2%D7%A6%D7%9E%D7%99%D7%9D/%D7%9E%D7%98%D7%9C%D7%95%D7%AA/%D7%9E%D7%98%D7%9C%D7%94%204/%D7%9E%D7%A6%D7%92%D7%AA1/%D7%A9%D7%A7%D7%95%D7%A4%D7%99%D7%AA1.JPG)# _**The Pokemons Game:**_
 
 The purpose of the Pokemon game, as already understood, is to be able to "eat" as many Pokemon as possible - and reach the highest grade,
 within the limited time, and the amount of limited "move" actions.
