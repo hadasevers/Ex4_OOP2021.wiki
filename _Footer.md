@@ -76,5 +76,4 @@ So on the one hand - we optimized the calls for action "move" according to our n
 ## **The GamePlay:**
 
 **Link to video:**
-
 https://user-images.githubusercontent.com/93738177/148704423-69ebce02-abd7-4c71-98e2-7f0db7d9ff54.mp4
