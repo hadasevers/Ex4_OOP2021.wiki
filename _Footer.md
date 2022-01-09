@@ -72,3 +72,6 @@ So on the one hand - we optimized the calls for action "move" according to our n
 
 ![Pictures from the game](https://github.com/hadasevers/Ex4_OOP2021/blob/main/wiki_image/%D7%A9%D7%A7%D7%95%D7%A4%D7%99%D7%AA1.JPG)
 ![](https://github.com/hadasevers/Ex4_OOP2021/blob/main/wiki_image/%D7%A9%D7%A7%D7%95%D7%A4%D7%99%D7%AA4.JPG)
+
+## **The GamePlay:**
+https://github.com/hadasevers/Ex4_OOP2021/blob/main/wiki_image/Ex4_video.mp4
