@@ -1,9 +1,9 @@
-## _**The Pokemons Game:**_
+# _**The Pokemons Game:**_
 
 The purpose of the Pokemon game, as already understood, is to be able to "eat" as many Pokemon as possible - and reach the highest grade,
 within the limited time, and the amount of limited "move" actions.
 
-# **Summary:**
+## **Summary:**
 
 To reach the goal, it is necessary to think of three main functions, which most influence the success of the game.
 First function - the starting point of the agents in the game.
@@ -16,7 +16,7 @@ Apparently this function should not have been used if we were not limited in the
 In the way we use this action as little as possible, and on the other hand - that the agents' update does not "skip" over Pokemon - so apparently even if the agent reached it -
 the Pokemon was not updated as the Pokemon we ate.
 
-# **The Classes in our implementation:**
+## **The Classes in our implementation:**
 
 In order to realize all the functions, build the pygame, and operate the game, we used different classes.
 Also in classes from previous assignments, and also new classes we added.
@@ -32,7 +32,7 @@ In addition, each agent has a speed - a rate at which it progresses on each edge
 When each edge also has a different weight - which expresses the speed in this edge.
 Each agent's speed of progress is perfected according to his speed, rib speed, and the amount of Pokemon (of course according to their value) that he ate.
 
-# **How to implement the functions and algorithms:**
+## **How to implement the functions and algorithms:**
 
 **The first function** - Start location: start_pos (num_of_agent)
 The function gets the number of agents there are at the current game stage.
