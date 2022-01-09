@@ -44,7 +44,7 @@ It also removes from the list the Pokemon whose source node is a target node of 
 Finally - there is a loop that places each agent on the next Pokemon on the list. When they are placed in the order of value of the Pokemon.
 That is, if the highest value Pokemon is on a edge that starts at node 2, then the first agent will be placed in a starting position at node 2.
 
-**The second function **- defines the next target of an agent.
+**The second function** - defines the next target of an agent.
 This function uses the Dijkstra's_algorithm.
 Here too we will use the list of Pokemon that are in the graph.
 At first, the function removes from the list all the Pokemon that have an agent on their way to them and very close to them.
@@ -55,7 +55,7 @@ The loop has accumulated on all of these agents, and each agent searches for the
 When she finds the same Pokemon, before she moves on to the next agent - it updates the agent's target to be the next node on the way to the same Pokemon - according to what we got in "short_path".
 And deletes from the list of Pokemon the Pokemon that are on the same side or very close to the same Pokemon as we mentioned in the previous function.
 
-**The third function **- determines when to call the action "move".
+**The third function** - determines when to call the action "move".
 As we explained at the beginning this function is only necessary because of the limitation in the use of this operation.
 We defined in the function two cases-
 One case - if there is an agent who is really close to a Pokemon - whether he is on the node of the Pokemon's source or on the edge right near him -
