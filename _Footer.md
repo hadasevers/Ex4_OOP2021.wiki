@@ -1,4 +1,4 @@
-_# **The Pokemons Game:**_
+## _**The Pokemons Game:**_
 
 The purpose of the Pokemon game, as already understood, is to be able to "eat" as many Pokemon as possible - and reach the highest grade,
 within the limited time, and the amount of limited "move" actions.
